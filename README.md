@@ -100,5 +100,5 @@ seaborn
 - Wrap the best model in a Streamlit app where a user enters measurements and sees a prediction
 
 ## Author
-**[Your Name]**, Machine Learning Intern at [CodeAlpha](https://www.codealpha.tech)
-[LinkedIn profile link]
+**Muhammad Fahadd**, Machine Learning Intern at CodeAlpha(https://www.codealpha.tech)
+https://www.linkedin.com/in/muhammad-fahad-analyst/
